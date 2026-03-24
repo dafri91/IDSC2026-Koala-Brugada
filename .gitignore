@@ -1,0 +1,9 @@
+# Abaikan folder dataset asli
+files/
+files.zip
+
+# Abaikan file data olahan yang ukurannya raksasa
+*.npy
+
+# Abaikan file cache/sampah dari VS Code
+.ipynb_checkpoints/
